@@ -38,3 +38,145 @@ This project helped develop practical knowledge of Python programming, Django we
 ## Learning Outcomes
 
 Gained hands-on experience in Django development, API integration, HTTP requests, JSON data processing, dynamic templates, exception handling, and building interactive Python-based web applications.
+# 🌦️ Weather Forecast Web Application
+
+A dynamic and user-friendly Weather Forecast Web Application built using **Python and Django**. This application allows users to search for different cities and view real-time weather information, including temperature, weather conditions, weather icons, and city-related background images.
+
+## 🚀 Project Overview
+
+The Weather App provides real-time weather updates by integrating the OpenWeatherMap API. Users can enter a city name and retrieve its current weather details through a simple search interface.
+
+The application uses Django for backend processing, HTML and CSS for frontend design, and external APIs to retrieve weather information and city images. It also includes basic error handling for unavailable city information.
+
+## ✨ Features
+
+- 🔍 Search weather information by city name.
+- 🌡️ Display real-time temperature in Celsius.
+- ☁️ Show current weather conditions.
+- 🌤️ Display weather icons based on conditions.
+- 🏙️ Retrieve city-related background images.
+- 📅 Display the current date.
+- 🎨 Modern and responsive user interface.
+- ⚠️ Handle unavailable city information.
+- 🔗 Integration with external APIs.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Django | Web application framework |
+| HTML5 | Frontend structure |
+| CSS3 | Styling and responsive design |
+| OpenWeatherMap API | Weather information |
+| Google Custom Search API | City background images |
+| SQLite | Database |
+
+## 📂 Project Structure
+
+```text
+Weather-App/
+│
+├── manage.py
+├── db.sqlite3
+│
+├── weatherapp/
+│   ├── migrations/
+│   ├── templates/
+│   │   └── weatherapp/
+│   │       └── index.html
+│   ├── admin.py
+│   ├── models.py
+│   ├── urls.py
+│   ├── views.py
+│   └── tests.py
+│
+├── weatherproject/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+└── static/
+    └── style.css
+```
+
+## ⚙️ Installation and Setup
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/your-username/Weather-App.git
+```
+
+**Step 2: Navigate to the project directory**
+
+```bash
+cd Weather-App
+```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install django requests
+```
+
+**Step 4: Configure API credentials**
+
+Open `weatherapp/views.py` and add your API credentials:
+
+- OpenWeatherMap API Key
+- Google Custom Search API Key
+- Google Search Engine ID
+
+**Step 5: Run database migrations**
+
+```bash
+python manage.py migrate
+```
+
+**Step 6: Start the development server**
+
+```bash
+python manage.py runserver
+```
+
+**Step 7: Open the application**
+
+Visit the following URL in your browser:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## 🔑 API Integration
+
+This project uses two external APIs:
+
+1. **OpenWeatherMap API:** Retrieves current weather information, including temperature, weather descriptions, and weather icons.
+2. **Google Custom Search API:** Retrieves city-related images for the application's background.
+
+Note: Valid API credentials are required for these external API features.
+
+## 🎯 Learning Outcomes
+
+- Practical experience with Python and Django.
+- Understanding API integration and HTTP requests.
+- Working with JSON responses.
+- Developing dynamic web pages using Django templates.
+- Implementing frontend styling using HTML and CSS.
+- Understanding backend request handling and exception handling.
+
+## 👨‍💻 Author
+
+**Vipul Thakare**
+
+GitHub: [Your GitHub Profile](https://github.com/your-username)
+
+LinkedIn: [Vipul Thakare](https://www.linkedin.com/in/vipul-thakare-087988258/)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
+
+**Thank you for visiting my Weather Forecast Web Application repository!**
